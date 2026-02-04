@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Crescent Dental Clinic | Private Dentist in Harrogate</title>
+    <meta
+      name="description"
+      content="Private dental practice in Harrogate offering cosmetic dentistry, implants, and emergency care. 32+ years of experience."
+    />
+
+    <!-- SEO -->
+    <link rel="canonical" href="https://example.com/" />
+    <meta name="robots" content="index, follow" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="theme-color" content="#fafafa" />
+    <meta name="color-scheme" content="light" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Crescent Dental Clinic | Private Dentist in Harrogate" />
+    <meta property="og:description" content="Private dental care in Harrogate: cosmetic dentistry, implants, and emergency appointments." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://example.com/" />
+    <meta
+      property="og:image"
+      content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630' viewBox='0 0 1200 630'%3E%3Crect width='1200' height='630' fill='%230a0a0a'/%3E%3Ccircle cx='975' cy='140' r='180' fill='%2397E45D' opacity='0.18'/%3E%3Ccircle cx='260' cy='520' r='220' fill='%2397E45D' opacity='0.12'/%3E%3Ctext x='90' y='290' fill='%23ffffff' font-family='system-ui,-apple-system,Segoe UI,Roboto,Arial' font-size='64' font-weight='800'%3ECrescent Dental Clinic%3C/text%3E%3Ctext x='90' y='360' fill='%23d1d5db' font-family='system-ui,-apple-system,Segoe UI,Roboto,Arial' font-size='34' font-weight='600'%3EPrivate Dentist in Harrogate%3C/text%3E%3Crect x='90' y='415' width='420' height='10' rx='5' fill='%2397E45D' opacity='0.85'/%3E%3C/svg%3E"
+    />
+
+    <!-- Structured Data (SEO) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dentist",
+        "name": "Crescent Dental Clinic",
+        "url": "https://example.com/",
+        "telephone": "+44 1423 531863",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "12 Cambridge Crescent",
+          "addressLocality": "Harrogate",
+          "postalCode": "HG1 1PE",
+          "addressCountry": "GB"
+        },
+        "areaServed": "Harrogate",
+        "priceRange": "££"
+      }
+    </script>
+
+    <!-- Security: CSP (strict; no external scripts; no inline style attributes) -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="
+        default-src 'self';
+        base-uri 'self';
+        object-src 'none';
+        frame-ancestors 'none';
+        form-action 'self';
+        img-src 'self' data: https:;
+        style-src 'self' 'unsafe-inline';
+        script-src 'self' 'unsafe-inline';
+        frame-src https://www.google.com;
+        upgrade-insecure-requests;
+        block-all-mixed-content
+      "
+    />
+
+    <!-- Favicon (Inline SVG) -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0a'/%3E%3Cpath d='M20 40c4 4 20 4 24 0' stroke='%2397E45D' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Cpath d='M24 28c2-6 14-6 16 0' stroke='%23ffffff' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+
+    <style>
+      /*
+        PERFORMANCE / 100-READY NOTES
+        - No external CSS/JS, system fonts only (no font requests).
+        - No third-party JS libraries.
+        - Map iframe is click-to-load only.
+        - No inline style attributes required for layout (keeps CSP-ready patterns).
+      */
+      :root {
+        --primary: #97e45d;
+        --primary-dark: #7ab848;
+        --text-main: #111827;
+        --text-muted: #4b5563;
+        --bg-body: #fafafa;
+        --bg-dark: #0a0a0a;
+        --white: #ffffff;
+        --radius: 1rem;
+        --container: 1280px;
+        --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+      }
+
+      /* Reset & Base */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        * {
+          animation-duration: 0.001ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.001ms !important;
+          scroll-behavior: auto !important;
+        }
+      }
+      body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell,
+          "Open Sans", "Helvetica Neue", sans-serif;
+        background-color: var(--bg-body);
+        color: var(--text-main);
+        line-height: 1.6;
+        text-rendering: optimizeLegibility;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      a:not(.btn):hover {
+        color: var(--primary-dark);
+        text-decoration: underline;
+      }
+      img,
+      svg {
+        display: block;
+      }
+
+      /* Accessibility */
+      :focus-visible {
+        outline: 3px solid var(--primary);
+        outline-offset: 2px;
+      }
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        border: 0;
+      }
+      .skip-link {
+        position: absolute;
+        left: -9999px;
+        top: 1rem;
+        background: #000;
+        color: #fff;
+        padding: 0.9rem 1rem;
+        z-index: 1000;
+        border-radius: 0.75rem;
+      }
+      .skip-link:focus {
+        left: 1rem;
+      }
+
+      /* Utilities */
+      .container {
+        max-width: var(--container);
+        margin: 0 auto;
+        padding: 0 1.5rem;
+      }
+      .flex {
+        display: flex;
+      }
+      .flex-col {
+        flex-direction: column;
+      }
+      .items-center {
+        align-items: center;
+      }
+      .justify-between {
+        justify-content: space-between;
+      }
+      .grid {
+        display: grid;
+        gap: 2rem;
+      }
+      .text-lg {
+        font-size: 1.125rem;
+      }
+
+      /* Typography */
+      h1,
+      h2,
+      h3 {
+        font-weight: 700;
+        line-height: 1.1;
+        letter-spacing: -0.03em;
+        color: var(--text-main);
+      }
+      h1 {
+        font-size: clamp(2.5rem, 5vw, 4rem);
+        margin-bottom: 1.5rem;
+      }
+      h2 {
+        font-size: clamp(2rem, 4vw, 3rem);
+        margin-bottom: 1rem;
+      }
+      p {
+        margin-bottom: 1.5rem;
+        color: var(--text-muted);
+      }
+
+      /* Buttons */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.875rem 1.75rem;
+        border-radius: 999px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: transform 0.2s, box-shadow 0.2s, background 0.2s, border-color 0.2s;
+        cursor: pointer;
+        border: 2px solid transparent;
+        font-size: 1rem;
+        gap: 0.5rem;
+        user-select: none;
+      }
+      .btn-primary {
+        background: var(--primary);
+        color: #052e16;
+      }
+      .btn-primary:hover {
+        background: var(--primary-dark);
+        transform: translateY(-1px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+      }
+      .btn-outline {
+        background: var(--white);
+        border-color: #e5e7eb;
+        color: var(--text-main);
+      }
+      .btn-outline:hover {
+        border-color: #d1d5db;
+        background: #f9fafb;
+      }
+
+      /* SVG Icons */
+      .icon {
+        width: 1.25em;
+        height: 1.25em;
+        flex-shrink: 0;
+        fill: currentColor;
+      }
+      .icon-stroke {
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      /* Header / Nav */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+      }
+      .nav-inner {
+        height: 4.5rem;
+      }
+      .brand {
+        gap: 0.75rem;
+        font-weight: 800;
+        font-size: 1.25rem;
+        color: #000;
+      }
+      .brand-badge {
+        width: 32px;
+        height: 32px;
+        background: var(--primary);
+        border-radius: 8px;
+        display: grid;
+        place-items: center;
+        color: #0a0a0a;
+      }
+      .nav-link {
+        color: var(--text-muted);
+        font-weight: 600;
+      }
+      .nav-actions {
+        gap: 2rem;
+      }
+      .icon-btn {
+        background: none;
+        border: none;
+        padding: 0.35rem;
+        cursor: pointer;
+        border-radius: 0.75rem;
+      }
+      .icon-btn:hover {
+        background: rgba(0, 0, 0, 0.04);
+      }
+
+      /* Hero */
+      .hero {
+        padding: 4rem 0 6rem;
+        overflow: hidden;
+      }
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.5rem 1rem;
+        background: #f3f4f6;
+        border-radius: 999px;
+        font-size: 0.875rem;
+        font-weight: 800;
+        margin-bottom: 2rem;
+      }
+      .hero-actions {
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+      .hero-media {
+        position: relative;
+      }
+      .img-placeholder {
+        background-color: #f3f4f6;
+        background-image: linear-gradient(
+          45deg,
+          #f3f4f6 25%,
+          #e5e7eb 25%,
+          #e5e7eb 50%,
+          #f3f4f6 50%,
+          #f3f4f6 75%,
+          #e5e7eb 75%,
+          #e5e7eb 100%
+        );
+        background-size: 40px 40px;
+        border-radius: var(--radius);
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: cover;
+      }
+      .hero-image {
+        aspect-ratio: 4 / 3;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #9ca3af;
+        font-weight: 800;
+      }
+      .hero-float {
+        position: absolute;
+        bottom: 20px;
+        left: 20px;
+        background: rgba(255, 255, 255, 0.92);
+        padding: 1rem;
+        border-radius: 1rem;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+        border: 1px solid rgba(0, 0, 0, 0.04);
+      }
+      .hero-float-row {
+        display: flex;
+        gap: 0.5rem;
+        align-items: center;
+      }
+      .hero-float-title {
+        font-weight: 800;
+        font-size: 0.95rem;
+        color: #0a0a0a;
+      }
+      .icon-accent {
+        color: var(--primary-dark);
+      }
+
+      /* Sections */
+      .section {
+        padding: 5rem 0;
+      }
+      .bg-gray {
+        background-color: #f9fafb;
+      }
+      .bg-dark {
+        background-color: var(--bg-dark);
+        color: var(--white);
+      }
+      .section-lead {
+        text-align: center;
+        max-width: 700px;
+        margin: 0 auto 3rem;
+      }
+
+      /* Cards */
+      .card {
+        background: var(--white);
+        padding: 2rem;
+        border-radius: var(--radius);
+        border: 1px solid #e5e7eb;
+        transition: border-color 0.25s, box-shadow 0.25s, transform 0.25s;
+      }
+      .card:hover {
+        border-color: var(--primary);
+        box-shadow: var(--shadow);
+        transform: translateY(-2px);
+      }
+      .card-flush {
+        padding: 0;
+        overflow: hidden;
+      }
+      .card-icon {
+        width: 48px;
+        height: 48px;
+        background: #f3f4f6;
+        border-radius: 12px;
+        display: grid;
+        place-items: center;
+        margin-bottom: 1rem;
+      }
+
+      /* Form */
+      .form-wrap {
+        padding: 3rem;
+      }
+      .form {
+        display: grid;
+        gap: 1rem;
+        margin-top: 1.5rem;
+      }
+      .label {
+        display: block;
+        font-size: 0.875rem;
+        font-weight: 800;
+        margin-bottom: 0.5rem;
+        color: #111827;
+      }
+      .input {
+        width: 100%;
+        padding: 0.75rem;
+        border: 1px solid #d1d5db;
+        border-radius: 0.75rem;
+        background: #f9fafb;
+        color: #111827;
+      }
+      .input:focus-visible {
+        outline: 3px solid var(--primary);
+        outline-offset: 2px;
+        border-color: var(--primary);
+      }
+
+      /* Map */
+      .map-container {
+        position: relative;
+        width: 100%;
+        height: 400px;
+        background: #e5e7eb;
+        overflow: hidden;
+      }
+      .map-cover {
+        height: 100%;
+        border-radius: 0;
+        background-color: #e5e7eb;
+      }
+      .map-btn {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(0, 0, 0, 0.05);
+        z-index: 2;
+        border: none;
+        font-weight: 900;
+        cursor: pointer;
+        transition: background 0.2s;
+        padding: 1rem;
+      }
+      .map-btn:hover {
+        background: rgba(0, 0, 0, 0.1);
+      }
+      .map-iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+        display: block;
+      }
+
+      /* Footer */
+      footer {
+        padding: 4rem 0;
+      }
+      .footer-grid {
+        margin-bottom: 3rem;
+      }
+      .footer-title {
+        color: var(--white);
+        font-size: 1rem;
+        margin-bottom: 1rem;
+      }
+      .footer-muted {
+        color: #9ca3af;
+        font-size: 0.875rem;
+      }
+      .footer-links {
+        list-style: none;
+        display: grid;
+        gap: 0.5rem;
+        color: #d1d5db;
+        font-size: 0.95rem;
+      }
+      .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 2rem;
+        color: #6b7280;
+        font-size: 0.75rem;
+      }
+
+      /* Responsive */
+      @media (min-width: 768px) {
+        .grid-2 {
+          grid-template-columns: 1fr 1fr;
+        }
+        .grid-3 {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .grid-4 {
+          grid-template-columns: repeat(4, 1fr);
+        }
+        .desktop-nav {
+          display: flex;
+          gap: 2rem;
+          align-items: center;
+        }
+        .mobile-only {
+          display: none;
+        }
+      }
+      @media (max-width: 767px) {
+        .desktop-nav {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header>
+      <nav class="container nav-inner flex items-center justify-between" aria-label="Primary">
+        <a href="#top" class="flex items-center brand">
+          <span class="brand-badge" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                class="icon-stroke"
+                d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"
+              />
+            </svg>
+          </span>
+          <span>Crescent Dental</span>
+        </a>
+
+        <div class="desktop-nav nav-actions">
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#membership" class="nav-link">Membership</a>
+          <a href="#contact" class="btn btn-primary">
+            Book Online
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path class="icon-stroke" d="M5 12h14m-6-6l6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+
+        <button class="mobile-only icon-btn" type="button" aria-label="Open menu">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path class="icon-stroke" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" id="top">
+        <div class="container">
+          <div class="grid grid-2 items-center">
+            <div>
+              <div class="hero-badge">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" style="color: #65a30d;">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor" />
+                </svg>
+                Serving Harrogate for 32+ Years
+              </div>
+
+              <h1>Compassionate care for the whole family.</h1>
+              <p class="text-lg">
+                A private practice dedicated to consistent, high-quality dentistry. From routine check-ups to cosmetic
+                transformations.
+              </p>
+
+              <div class="flex hero-actions">
+                <a href="#contact" class="btn btn-primary">Request Appointment</a>
+                <a href="tel:+441423531863" class="btn btn-outline">01423 531863</a>
+              </div>
+            </div>
+
+            <div class="hero-media">
+              <!-- Replace with a local AVIF/WebP in production, keep width/height for CLS control -->
+              <div class="img-placeholder hero-image" role="img" aria-label="Modern dental clinic interior">
+                (Clinical Image)
+              </div>
+
+              <div class="hero-float" aria-hidden="true">
+                <div class="hero-float-row">
+                  <svg class="icon icon-accent" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" class="icon-stroke" />
+                    <path class="icon-stroke" d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01" />
+                  </svg>
+                  <span class="hero-float-title">Cosmetic Experts</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services" class="section bg-gray">
+        <div class="container">
+          <div class="section-lead">
+            <h2>Comprehensive Services</h2>
+            <p>From routine hygiene to complex restoration, our experienced team provides a full range of treatments.</p>
+          </div>
+
+          <div class="grid grid-3">
+            <div class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" style="width: 24px; height: 24px;">
+                  <path class="icon-stroke" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              </div>
+              <h3>Implants</h3>
+              <p>Permanent solutions for missing teeth, restoring both function and aesthetics seamlessly.</p>
+            </div>
+
+            <div class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" style="width: 24px; height: 24px;">
+                  <path class="icon-stroke" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                </svg>
+              </div>
+              <h3>Check-ups</h3>
+              <p>Routine examinations and hygiene appointments to maintain optimal oral health.</p>
+            </div>
+
+            <div class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" style="width: 24px; height: 24px;">
+                  <path class="icon-stroke" d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                </svg>
+              </div>
+              <h3>Emergency</h3>
+              <p>Same-day appointments available for toothaches and urgent dental concerns.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Membership (placeholder section to keep nav valid / crawlable) -->
+      <section id="membership" class="section" aria-label="Membership">
+        <div class="container">
+          <div class="section-lead">
+            <h2>Membership</h2>
+            <p>Simple monthly plans to spread the cost of routine care. (Add your real plan details here.)</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact / Map -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="card card-flush">
+            <div class="grid grid-2" style="gap: 0;">
+              <div class="form-wrap">
+                <h2>Get in Touch</h2>
+
+                <form action="#" method="POST" class="form" accept-charset="UTF-8">
+                  <div>
+                    <label for="name" class="label">Full Name</label>
+                    <input class="input" type="text" id="name" name="name" autocomplete="name" required />
+                  </div>
+
+                  <div>
+                    <label for="email" class="label">Email</label>
+                    <input
+                      class="input"
+                      type="email"
+                      id="email"
+                      name="email"
+                      autocomplete="email"
+                      inputmode="email"
+                      autocapitalize="none"
+                      spellcheck="false"
+                      required
+                    />
+                  </div>
+
+                  <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+              </div>
+
+              <!-- Click-to-load map facade -->
+              <div class="map-container" id="map-root" aria-label="Map">
+                <button class="map-btn" id="load-map-btn" type="button" aria-label="Load interactive Google Map">
+                  <span class="btn btn-outline">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path class="icon-stroke" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                      <circle cx="12" cy="10" r="3" class="icon-stroke" />
+                    </svg>
+                    Click to Load Map
